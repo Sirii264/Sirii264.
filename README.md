@@ -24,14 +24,14 @@
 ## 💻 Tech Stack
 
 **Languages**
-
+python, R , C , Java , C++
 
 
 \
 
 
 **Data Science & A**
-
+Excel, Powerpoint, Tabulea, PowerBI, DV
 \
 
 
